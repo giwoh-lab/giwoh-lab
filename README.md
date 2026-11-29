@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./banner.gif" width="100%" alt="Banner" />
   
-  <h3>Hi, I'm Hoàng (Vivisect0r / Giwoh) 👋</h3>
+  <h3>Hi, I'm Hoàng (Vivixect0r / Giwoh) 👋</h3>
   <p>Information Security Student @ UIT | Aspiring Penetration Tester | CTF Player</p>
 
   <p>
