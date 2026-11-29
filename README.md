@@ -1,16 +1,12 @@
-## Hi there 👋
+<div align="center">
+  <img src="./banner.gif" width="100%" alt="Banner" />
+  
+  <h3>Hi, I'm Hoàng (Vivisect0r / Giwoh) 👋</h3>
+  <p>Information Security Student @ UIT | Aspiring Penetration Tester | CTF Player</p>
 
-<!--
-**giwoh-lab/giwoh-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <p>
+    <a href="https://giwoh-lab.github.io/">
+      <img src="https://img.shields.io/badge/CTF_Writeups_&_Blog-giwoh--lab.github.io-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Blog" />
+    </a>
+  </p>
+</div>
